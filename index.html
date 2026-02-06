@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="icons/icon-192.png" />
+   <!-- ios support -->
+<!-- ios support -->
+<link rel="apple-touch-icon" href="assests/icons/icon-48x48.png"/>
+<link rel="apple-touch-icon" href="assests/icons/icon-72x72.png"/>
+<link rel="apple-touch-icon" href="assests/icons/icon-96x96.png"/>
+<link rel="apple-touch-icon" href="assests/icons/icon-128x128.png"/>
+<link rel="apple-touch-icon" href="assests/icons/icon-144x144.png"/>
+<link rel="apple-touch-icon" href="assests/icons/icon-152x152.png"/>
+<link rel="apple-touch-icon" href="assests/icons/icon-192x192.png"/>
+<link rel="apple-touch-icon" href="assests/icons/icon-256x256.png"/>
+<link rel="apple-touch-icon" href="assests/icons/icon-384x384.png"/>
+<link rel="apple-touch-icon" href="assests/icons/icon-512x512.png"/>
+<meta name="apple-mobile-web-app-status-bar" content="#adff2f" />
+<meta name="theme-color" content="#adff2f" />
+</head>
+<body>
+    <!--  -->
+    <!-- MOBILE MENU TOGGLER -->
+    <div class="menu-container">
+    <div id="menu-toggle" class="menu-toggle">☰</div>
+    <div id="side-menu" class="side-menu">
+    <button id="install-btn" class="menu-btn">Install Game</button>
+    </div>
+    </div>
+
+   <h1>Tic Tac Toe</h1>
+   <div id="board">
+    <div data-index="1" class="tile right-border bottom-border"></div>
+    <div data-index="2" class="tile right-border bottom-border"></div>
+    <div data-index="3" class="tile bottom-border"></div>
+    <div data-index="4" class="tile right-border bottom-border"></div>
+    <div data-index="5" class="tile right-border bottom-border"></div>
+    <div data-index="6" class="tile bottom-border"></div>
+    <div data-index="7" class="tile right-border"></div>
+    <div data-index="8" class="tile right-border"></div>
+    <div data-index="9" class="tile"></div>
+    <div class="strike" id="strike"></div>
+    </div>
+    <div id="game-over-area" class="hidden">
+    <h2 id="game-over-text"> Winner is X</h2>
+    <button id="play-again">Play Again</button>
+    </div>
+    <!--  -->
+    <script src="app.js"></script>
+</body>
+</html>
